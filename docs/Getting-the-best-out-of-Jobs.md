@@ -114,7 +114,7 @@ Paste the text of `AGENT-GUIDE.md` into its instructions, with the project name,
 
 - **Test first what would hurt most.** Start with money, stock, permissions and anything that already broke once.
 - **One test per bug.** When something breaks, write a test that fails on the broken version, then fix it. The test stays.
-- **Keep them fast.** Checks run one by one, so a slow check delays every change in the queue.
+- **Keep them fast.** Each project runs one check at a time, so a slow check delays every change in that project.
 - **Use `required_tests`.** Name the tests that must run, as `test_shop.ShopTests.test_total_rounds_to_cents`. Without it, a
   change could delete a test and still pass.
 - **Allow no skips.** Keep `allow_skips = false`. A skipped test makes the result `inconclusive`, so nobody can hide a gap.
