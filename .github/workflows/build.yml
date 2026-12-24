@@ -1,0 +1,11 @@
+name: build
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y g++ cmake ninja-build zlib1g-dev libssl-dev libexpat1-dev
+      - run: cmake -S . -B build -G Ninja && cmake --build build
+      - run: build/unit_tests && build/plant_tests
+      # The acceptance tests need bubblewrap and a systemd user session, so run them on your own machine.

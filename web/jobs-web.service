@@ -1,0 +1,9 @@
+[Unit]
+Description=Jobs over HTTPS: starts `jobs web` for each request
+
+[Service]
+User=jobs
+ExecStart=/usr/sbin/fcgiwrap -f -c 16 -p PROGRAM
+StandardInput=socket
+StandardOutput=null
+StandardError=journal

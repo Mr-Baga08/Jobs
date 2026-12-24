@@ -1,0 +1,10 @@
+[Unit]
+Description=Jobs over HTTPS: where nginx hands over requests
+
+[Socket]
+ListenStream=/run/jobs-web.socket
+SocketUser=www-data
+SocketMode=0600
+
+[Install]
+WantedBy=sockets.target

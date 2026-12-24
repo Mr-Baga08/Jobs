@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobs on {{host}}</title>
+<style>
+{{style}}</style>
+</head>
+<body>
+<header><nav>{{brand}}<span class="who">Administrator</span></nav></header>
+<main>
+<h1>Settings for {{host}}</h1>
+{{machine}}{{notice}}
+
+<h2>People</h2>
+<ul>
+{{people}}</ul>
+<form class="fields" method="post" action="allow">
+<label for="person">Name</label>
+<input id="person" name="name" required autocomplete="off" value="{{typed_name}}">
+<label for="key">Public SSH key</label>
+<textarea id="key" name="key" rows="3" spellcheck="false" aria-describedby="key-note">{{typed_key}}</textarea>
+<small id="key-note">Leave empty to get a token for HTTPS instead.</small>
+<button>Add</button>
+</form>
+
+<h2>Projects</h2>
+{{projects}}
+<h2>Sign-in with Zoho</h2>
+{{zoho}}
+<h2>Plane</h2>
+<p>Name a change after its work item, such as proj-12-new-header, and Jobs shows its state on PROJ-12.</p>
+{{plane}}</main>
+</body>
+</html>

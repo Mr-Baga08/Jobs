@@ -1,0 +1,10 @@
+# What must pass. Keep this outside the repository, so that no change can edit it.
+[[checks]]
+name = "unit"
+command = ["python3", "/jobs/unittest_junit.py", "test_*.py"]
+timeout_seconds = 60
+memory_mb = 512
+
+# With pytest in a virtual environment:
+# read_only = ["/srv/venvs/shop"]     (at the top of the file)
+# command = ["/srv/venvs/shop/bin/python", "-m", "pytest", "--junitxml=/report.xml"]
