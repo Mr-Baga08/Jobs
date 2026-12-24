@@ -1,4 +1,6 @@
-<img src="docs/logo.svg" alt="Jobs" width="160">
+<div align="center">
+  <img src="docs/logo.svg" alt="Jobs" width="160">
+</div>
 
 # Jobs
 
